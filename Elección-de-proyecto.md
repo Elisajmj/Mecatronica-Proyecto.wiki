@@ -23,7 +23,7 @@ Aquí presentamos las mejores ideas de la lluvia de ideas
 
 Nuestra primera idea era hacer un barco teledirigido que lanzase algo con un cañón.
 
-![Barco teledirigido](resources/figures/barco-teledirigido.png)
+![Barco teledirigido](https://github.com/Elisajmj/Mecatronica-Proyecto/blob/main/resources/figures/barco-teledirigido.png)
 
 Lo más importante es que tuviese un buen recubrimiento o base que fuese himpermeable y que flotase.
 
@@ -33,6 +33,8 @@ Pero, finalmente descartamos esta idea porque para la demostración tendríamos 
 
 Nos decantamos por un tren que se moviese por unas vías y detectase si había algún obstáculo en ellas y que además se detuviese si un semáforo estaba en rojo.
 
+![Tren móvil](https://github.com/Elisajmj/Mecatronica-Proyecto/blob/main/resources/figures/tren-movil.png)
+
 La idea de un robot móvil nos pareció la más sencilla de construir y teníamos pensada la electrónica que podíamos incluir en nuestro tren.
 
 Sin embargo, nos parecía que esta idea era la más común que la mayoría haríamos un robot móvil asique descartamos la idea.
@@ -41,6 +43,8 @@ Sin embargo, nos parecía que esta idea era la más común que la mayoría harí
 
 Esta idea consiste en un gusano neumático que se expande por el medio.
 
+![Gusano neumático](https://github.com/Elisajmj/Mecatronica-Proyecto/blob/main/resources/figures/gusano-neumatico.png)
+
 Nos parecía un reto interesante hacer un robot que nos permitiese explorar el concepto de movilidad por un entorno desconocido en robótica espacial.
 
 No obstante, desechamos la idea por la dificultad del movimiento del mismo y porque no sabíamos como incorporar la electrónica.
@@ -48,6 +52,8 @@ No obstante, desechamos la idea por la dificultad del movimiento del mismo y por
 ### Máquina expendedora
 
 Queremos hacer una máquina expendedora que se asemaje a la funcionalidad de una real pero que sea más sencilla.
+
+![Máquina expendedora](https://github.com/Elisajmj/Mecatronica-Proyecto/blob/main/resources/figures/maquina-expendedora.png)
 
 Tenemos varias ideas para la electrónica y las funcionalidades que queremos que tenga.
 
