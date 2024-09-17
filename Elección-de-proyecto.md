@@ -21,41 +21,53 @@ Aquí presentamos las mejores ideas de la lluvia de ideas
 
 ### Barco teledirigido
 
-Nuestra primera idea era hacer un barco teledirigido que lanzase algo con un cañón.
-
 ![Barco teledirigido](https://github.com/Elisajmj/Mecatronica-Proyecto/blob/main/resources/figures/barco-teledirigido.png)
 
-Lo más importante es que tuviese un buen recubrimiento o base que fuese himpermeable y que flotase.
+Nuestra primera idea era hacer un barco teledirigido que lanzase algo por un cañón.
 
-Pero, finalmente descartamos esta idea porque para la demostración tendríamos que traer un barreño con agua y en un espacio tan pequeño no se vería la funcionalidad con certeza.
+|**Pros**|**Contras**|
+|--|--|
+| :heavy_plus_sign: Electrónica sencilla | :heavy_minus_sign: Peligro de que la electrónica se moje |
+| :heavy_plus_sign: Hardware ya hecho | :heavy_minus_sign: Demostración en un espacio reducido |
+
+Lo más difícil es que tenga un buen recubrimiento o una base himpermeable y que flote. Pero, principalmente descartamos esta idea porque para la demostración tendríamos que traer un barreño con agua y en un espacio tan pequeño no se vería la funcionalidad con certeza.
 
 ### Tren móvil
 
-Nos decantamos por un tren que se moviese por unas vías y detectase si había algún obstáculo en ellas y que además se detuviese si un semáforo estaba en rojo.
-
 ![Tren móvil](https://github.com/Elisajmj/Mecatronica-Proyecto/blob/main/resources/figures/tren-movil.png)
 
-La idea de un robot móvil nos pareció la más sencilla de construir y teníamos pensada la electrónica que podíamos incluir en nuestro tren.
+Nos decantamos por un tren que se moviese por unas vías y detectase si había algún obstáculo en ellas y que además se detuviese si un semáforo estaba en rojo.
 
-Sin embargo, nos parecía que esta idea era la más común que la mayoría haríamos un robot móvil asique descartamos la idea.
+|**Pros**|**Contras**|
+|--|--|
+| :heavy_plus_sign: Experiencia con el software que vamos a implementar | :heavy_minus_sign: Poca electrónica |
+| :heavy_plus_sign: Hardware fácil de hacer | :heavy_minus_sign: Poco original |
+
+La idea de un robot móvil nos pareció la más sencilla de construir y teníamos pensado las funciones principales. Sin embargo, nos parece que esta idea es poco original ya que la mayoría se decanta por un robot móvil, por eso descartamos la idea.
 
 ### Gusano neumático
 
-Esta idea consiste en un gusano neumático que se expande por el medio.
-
 ![Gusano neumático](https://github.com/Elisajmj/Mecatronica-Proyecto/blob/main/resources/figures/gusano-neumatico.png)
 
-Nos parecía un reto interesante hacer un robot que nos permitiese explorar el concepto de movilidad por un entorno desconocido en robótica espacial.
+Esta idea consiste en un gusano neumático que se expande por el medio.
 
-No obstante, desechamos la idea por la dificultad del movimiento del mismo y porque no sabíamos como incorporar la electrónica.
+|**Pros**|**Contras**|
+|--|--|
+| :heavy_plus_sign: Reto personal | :heavy_minus_sign: No tenemos cómo fabricar el hardware |
+| :heavy_plus_sign: Originalidad | :heavy_minus_sign: Dificultad por el movimiento |
+
+Nos parece un reto interesante hacer un robot que nos permita explorar el concepto de movilidad por un entorno desconocido en robótica espacial. No obstante, desechamos la idea por la dificultad que esto tiene.
 
 ### Máquina expendedora
 
-Queremos hacer una máquina expendedora que se asemaje a la funcionalidad de una real pero que sea más sencilla.
-
 ![Máquina expendedora](https://github.com/Elisajmj/Mecatronica-Proyecto/blob/main/resources/figures/maquina-expendedora.png)
 
-Tenemos varias ideas para la electrónica y las funcionalidades que queremos que tenga.
+Queremos hacer una máquina expendedora que se asemaje a la funcionalidad de una real pero que sea más sencilla.
 
-Es el proyecto que queremos llevar a cabo porque nos parece el más original y además es asequible y creemos que puede estar muy chula la idea.
+|**Pros**|**Contras**|
+|--|--|
+| :heavy_plus_sign: Experiencia con el software que vamos a implementar | :heavy_minus_sign: Diseño del hardware |
+| :heavy_plus_sign: Originalidad | :heavy_minus_sign: Mucha electrónica |
+
+Tenemos varias ideas para la electrónica y las funcionalidades que queremos que tenga. Es el proyecto que queremos llevar a cabo porque nos parece el más original y, además, es asequible y realista.
 
