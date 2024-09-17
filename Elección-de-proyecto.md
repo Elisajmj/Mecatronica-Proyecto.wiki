@@ -23,6 +23,8 @@ Aquí presentamos las mejores ideas de la lluvia de ideas
 
 Nuestra primera idea era hacer un barco teledirigido que lanzase algo con un cañón.
 
+![Barco teledirigido](resources/figures/barco-teledirigido.png)
+
 Lo más importante es que tuviese un buen recubrimiento o base que fuese himpermeable y que flotase.
 
 Pero, finalmente descartamos esta idea porque para la demostración tendríamos que traer un barreño con agua y en un espacio tan pequeño no se vería la funcionalidad con certeza.
