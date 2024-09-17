@@ -1,6 +1,6 @@
 ### Conceptos generales máquina expendedora
-- Hacer una máquina expendedora con producotos distribuidos en un 3x3
-- Hacer un "lector de tarjetas" con un ultrasonidos
-- El ultrasonidos detecta si tiene un cliente cerca
-- Seleccionar el producto con un numpad
-- Que tenga feedback con una pantalla, leds y un sonido
+- [ ] Hacer una máquina expendedora con producotos distribuidos en un 3x3
+- [ ] Hacer un "lector de tarjetas" con un ultrasonidos
+- [ ] El ultrasonidos detecta si tiene un cliente cerca
+- [ ] Seleccionar el producto con un numpad
+- [ ] Que tenga feedback con una pantalla, leds y un sonido
