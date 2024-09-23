@@ -4,3 +4,20 @@
 - [ ] El ultrasonidos detecta si tiene un cliente cerca
 - [ ] Seleccionar el producto con un numpad
 - [ ] Que tenga feedback con una pantalla, leds y un sonido
+
+### Boceto de los componentes
+
+- [ ] Arduino Mega
+- [ ] Keypad
+- [ ] Display LCD
+- [ ] Ultrasonido
+- [ ] Alambre
+- [ ] Servo/Motor (360º)
+- [ ] Protoboard
+- [ ] Resistencias 
+- [ ] Potenciometro (Brillo LCD)
+- [ ] Cables
+- [ ] Cartón/Contrachapado/Fe
+- [ ] Lámina de plástico transparente
+- [ ] Superglue
+
