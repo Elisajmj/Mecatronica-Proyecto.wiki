@@ -20,4 +20,5 @@
 - [ ] Cartón/Contrachapado/Fe
 - [ ] Lámina de plástico transparente
 - [ ] Superglue
+- [ ] LEDs
 
