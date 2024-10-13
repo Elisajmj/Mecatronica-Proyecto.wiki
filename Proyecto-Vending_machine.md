@@ -22,6 +22,10 @@
 - [ ] Superglue
 - [ ] LEDs
 
+### Planos 2D de la máquina
+
+![Planos 2D](https://github.com/Elisajmj/Mecatronica-Proyecto/blob/main/resources/figures/planos2d.png)
+
 ### Esquema electrónica
 
 Hemos hecho un fritzing con el esquema de conexiones de la electrónica.
