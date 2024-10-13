@@ -24,8 +24,10 @@
 
 ### Esquema electrónica
 
-Hemos hecho un fritzing con el esquema de conexiones de la electrónica:
+Hemos hecho un fritzing con el esquema de conexiones de la electrónica.
 
 ![Electrónica](https://github.com/Elisajmj/Mecatronica-Proyecto/blob/main/resources/figures/electronics-connection.png)
+
+En la siguiente imagen se puede comprobar la conexión del keypad con el arduino para su funcionamiento:
 
 ![Keypad](https://github.com/Elisajmj/Mecatronica-Proyecto/blob/main/resources/figures/keypad-connection.png)
