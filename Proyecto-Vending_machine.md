@@ -24,7 +24,7 @@
 
 ### Planos 2D de la máquina
 
-![Planos 2D](https://github.com/Elisajmj/Mecatronica-Proyecto/blob/main/resources/figures/planos2d.png)
+![Planos 2D](https://github.com/Elisajmj/Mecatronica-Proyecto/blob/main/resources/figures/planos2D-vending.png)
 
 ### Esquema electrónica
 
