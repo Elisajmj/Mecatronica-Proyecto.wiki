@@ -22,3 +22,7 @@
 - [ ] Superglue
 - [ ] LEDs
 
+### Esquema electrónica
+
+
+
