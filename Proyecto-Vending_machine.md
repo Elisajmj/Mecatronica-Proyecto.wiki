@@ -3,7 +3,7 @@
 - [ ] Hacer un "lector de tarjetas" con un ultrasonidos
 - [ ] El ultrasonidos detecta si tiene un cliente cerca
 - [ ] Seleccionar el producto con un keypad
-- [ ] Que tenga feedback con una pantalla LCD, leds y un buzzer (opcional)
+- [ ] Que tenga feedback con una pantalla LCD, leds y un buzzer (plus)
 
 ### Boceto de los componentes
 
