@@ -24,5 +24,8 @@
 
 ### Esquema electrónica
 
+Hemos hecho un fritzing con el esquema de conexiones de la electrónica:
 
+![Electrónica](https://github.com/Elisajmj/Mecatronica-Proyecto/blob/main/resources/figures/electronics-connection.png)
 
+![Keypad](https://github.com/Elisajmj/Mecatronica-Proyecto/blob/main/resources/figures/keypad-connection.png)
