@@ -1,26 +1,26 @@
 ### Conceptos generales máquina expendedora
 - [ ] Hacer una máquina expendedora con producotos distribuidos en un 3x3
-- [ ] Hacer un "lector de tarjetas" con un ultrasonidos
+- [x] Hacer un "lector de tarjetas" con un ultrasonidos
 - [ ] El ultrasonidos detecta si tiene un cliente cerca
 - [ ] Seleccionar el producto con un keypad
 - [ ] Que tenga feedback con una pantalla LCD, leds y un buzzer (plus)
 
 ### Boceto de los componentes
 
-- [ ] Arduino Mega
+- [x] Arduino Mega
 - [ ] Keypad
-- [ ] Display LCD
-- [ ] Ultrasonido
+- [x] Display LCD
+- [x] Ultrasonido
 - [ ] Alambre
-- [ ] Servo/Motor (360º)
-- [ ] Protoboard
-- [ ] Resistencias 
-- [ ] Potenciometro (Brillo LCD)
-- [ ] Cables
+- [x] Servo/Motor (360º)
+- [x] Protoboard
+- [x] Resistencias 
+- [x] Potenciometro (Brillo LCD)
+- [x] Cables
 - [ ] Cartón/Contrachapado/Fe
 - [ ] Lámina de plástico transparente
 - [ ] Superglue
-- [ ] LEDs
+- [x] LEDs
 
 ### Planos 2D de la máquina
 
@@ -35,3 +35,14 @@ Hemos hecho un fritzing con el esquema de conexiones de la electrónica.
 En la siguiente imagen se puede comprobar la conexión del keypad con el arduino para su funcionamiento:
 
 ![Keypad](https://github.com/Elisajmj/Mecatronica-Proyecto/blob/main/resources/figures/keypad-connection.png)
+
+### Circuito eléctrico
+
+Con la herramienta nueva que hemos aprendido, KiCad, hemos hecho una PCB del proyecto.
+
+Lo único que no hemos podido incluir el ultrasonidos, ni el keypad porque no se encuentran en la aplicación.
+
+En la siguiente imagen se puede ver mejor el esquema:
+
+![PCB](https://github.com/Elisajmj/Mecatronica-Proyecto/blob/main/circuito_electrico/circuito_electrico.png)
+
