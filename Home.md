@@ -1,1 +1,1 @@
-Este es el proyecto de el grupo conformado por Elisa, Sofía y Santiago.
+Este es el proyecto del grupo formado por Elisa, Sofía y Santiago.
