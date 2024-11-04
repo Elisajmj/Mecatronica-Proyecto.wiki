@@ -40,6 +40,8 @@ En la siguiente imagen se puede comprobar la conexión del keypad con el arduino
 
 Con la herramienta nueva que hemos aprendido, KiCad, hemos hecho una PCB del proyecto.
 
+Este proyecto está diseñado para ser compatible con un Arduino UNO.
+
 Lo único que no hemos podido incluir el ultrasonidos, ni el keypad porque no se encuentran en la aplicación.
 
 En la siguiente imagen se puede ver mejor el esquema:
