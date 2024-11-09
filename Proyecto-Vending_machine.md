@@ -48,3 +48,11 @@ En la siguiente imagen se puede ver mejor el esquema:
 
 ![PCB](https://github.com/Elisajmj/Mecatronica-Proyecto/blob/main/circuito_electrico/circuito_electrico.png)
 
+
+### Bocento 3D y cotas de las piezas
+
+Ayundandonos de FreeCAD hemos creado el modelo 3D de la máquina expendedora.
+
+
+![maq](https://github.com/user-attachments/assets/f8de3351-bde9-4949-90b4-5d1bd45dd02b)
+
