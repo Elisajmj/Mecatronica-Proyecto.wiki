@@ -56,3 +56,7 @@ Ayundandonos de FreeCAD hemos creado el modelo 3D de la máquina expendedora.
 
 ![maq](https://github.com/user-attachments/assets/f8de3351-bde9-4949-90b4-5d1bd45dd02b)
 
+Ejemplo de las cotas que hemos hecho
+
+![image](https://github.com/user-attachments/assets/3026d64e-2cee-4b33-bc10-2d2f434dac7e)
+
