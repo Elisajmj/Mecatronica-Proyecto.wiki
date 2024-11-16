@@ -1,11 +1,11 @@
-### Conceptos generales máquina expendedora
+## Conceptos generales máquina expendedora
 - [ ] Hacer una máquina expendedora con producotos distribuidos en un 3x3
 - [x] Hacer un "lector de tarjetas" con un ultrasonidos
 - [x] El ultrasonidos detecta si tiene un cliente cerca
 - [ ] Seleccionar el producto con un keypad
 - [ ] Que tenga feedback con una pantalla LCD, leds y un buzzer (plus)
 
-### Boceto de los componentes
+## Boceto de los componentes
 
 - [x] Arduino Mega
 - [ ] Keypad
@@ -22,11 +22,23 @@
 - [ ] Superglue
 - [x] LEDs
 
-### Planos 2D de la máquina
+## Planos 2D de la máquina
 
 ![image](https://github.com/user-attachments/assets/e582053d-e3d8-4741-888e-e79ffa033983)
 
-### Esquema electrónica
+## Planos 3D y cotas de las piezas
+
+Ayundandonos de FreeCAD hemos creado el modelo 3D de la máquina expendedora.
+
+
+![maq](https://github.com/user-attachments/assets/f8de3351-bde9-4949-90b4-5d1bd45dd02b)
+
+Ejemplo de las cotas que hemos hecho
+
+![image](https://github.com/user-attachments/assets/3026d64e-2cee-4b33-bc10-2d2f434dac7e)
+
+
+## Esquema electrónica
 
 Hemos hecho un fritzing con el esquema de conexiones de la electrónica.
 
@@ -35,6 +47,9 @@ Hemos hecho un fritzing con el esquema de conexiones de la electrónica.
 En la siguiente imagen se puede comprobar la conexión del keypad con el arduino para su funcionamiento:
 
 ![Keypad](https://github.com/Elisajmj/Mecatronica-Proyecto/blob/main/resources/figures/keypad-connection.png)
+
+
+
 
 ### Circuito eléctrico
 
@@ -49,19 +64,10 @@ En la siguiente imagen se puede ver mejor el esquema:
 ![PCB](https://github.com/Elisajmj/Mecatronica-Proyecto/blob/main/circuito_electrico/circuito_electrico.png)
 
 
-### Bocento 3D y cotas de las piezas
+<br>
 
-Ayundandonos de FreeCAD hemos creado el modelo 3D de la máquina expendedora.
-
-
-![maq](https://github.com/user-attachments/assets/f8de3351-bde9-4949-90b4-5d1bd45dd02b)
-
-Ejemplo de las cotas que hemos hecho
-
-![image](https://github.com/user-attachments/assets/3026d64e-2cee-4b33-bc10-2d2f434dac7e)
-
-
-## Keypad
+## Funcionamiento de los componentes
+### Keypad
 
 La disposición de los pines para la mayoría de los teclados de membrana se verá así:
 
@@ -100,7 +106,7 @@ Nos hemos ayudado de este código para poner en marcha el keypad: [código keypa
 
 
 
-
+<br>
 
 
 ## Tareas
