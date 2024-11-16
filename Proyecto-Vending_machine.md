@@ -24,7 +24,7 @@
 
 ### Planos 2D de la máquina
 
-![Planos 2D](https://github.com/Elisajmj/Mecatronica-Proyecto/blob/main/resources/figures/planos2D-vending.svg)
+![image](https://github.com/user-attachments/assets/e582053d-e3d8-4741-888e-e79ffa033983)
 
 ### Esquema electrónica
 
@@ -59,4 +59,25 @@ Ayundandonos de FreeCAD hemos creado el modelo 3D de la máquina expendedora.
 Ejemplo de las cotas que hemos hecho
 
 ![image](https://github.com/user-attachments/assets/3026d64e-2cee-4b33-bc10-2d2f434dac7e)
+
+
+## Keypad
+
+La disposición de los pines para la mayoría de los teclados de membrana se verá así:
+
+
+![image](https://github.com/user-attachments/assets/e49652df-914e-460e-b6a2-bcfb194fefa3)
+
+(Donde R representa las filas y C las columnas)
+
+Podríamos conectar directamente mediante cables macho-macho el keypad con los pines digitales de nuestra arduino mega, pero vamos a utilizar varios elementos y no hay suficientes pins.
+
+**Diagrama de conexiones del keypad**
+
+![image](https://github.com/user-attachments/assets/156ebe0d-62ce-4fb0-b3d8-85037e38b537)
+
+
+Para conectarlo a la protoboard hemos diseñado nuestro circuto teniendo en cuenta el uso de resistencias.
+
+![image](https://github.com/user-attachments/assets/d7dfc8f2-9e45-4bc2-8733-c16c838c5ac8)
 
