@@ -70,17 +70,43 @@ La disposición de los pines para la mayoría de los teclados de membrana se ver
 
 (Donde R representa las filas y C las columnas)
 
-Podríamos conectar directamente mediante cables macho-macho el keypad con los pines digitales de nuestra arduino mega, pero vamos a utilizar varios elementos y no hay suficientes pins.
+Hemos conectado directamente mediante cables macho-macho el keypad con los pines digitales de nuestra arduino mega.
+
+ <br>
 
 **Diagrama de conexiones del keypad**
 
 ![image](https://github.com/user-attachments/assets/156ebe0d-62ce-4fb0-b3d8-85037e38b537)
 
 
-Para conectarlo a la protoboard hemos diseñado nuestro circuto teniendo en cuenta el uso de resistencias.
-
-![image](https://github.com/user-attachments/assets/d7dfc8f2-9e45-4bc2-8733-c16c838c5ac8)
-
 Para poder utilizar el keypad hemos tenido que instalar la librería keypad.
 
 ![image](https://github.com/user-attachments/assets/a29378d3-0bdc-420a-99d2-5a1041ff1942)
+
+
+Nos hemos ayudado de este código para poner en marcha el keypad: [código keypad](https://www.instructables.com/Connecting-a-4-x-4-Membrane-Keypad-to-an-Arduino/)
+
+**Funcionamiento del keypad sin tener en cuenta el LCD display**
+
+- Para elegir el producto hay que añadir un código. (Hemos definido los códigos **A11, A12, B11, B12**)
+- Comprobamos que el código que se ha introducido es correcto.
+- Una vez elegido el producto, para confirmar compra pulsamos '#'.
+
+
+![keypad-f](https://github.com/user-attachments/assets/14713de5-a7f2-4ef1-ad2e-9ad59c45a8dd)
+
+
+
+
+
+
+
+
+
+## Tareas
+- [x] Recoger en el laboratorio los componentes que vamos a utilizar.
+- [x] Comprar componentes que no tienen en el laboratorio.
+- [ ] Código Keypad y display LCD.
+- [x] Código ultrasonidos.
+- [ ] Código servomotores.
+- [ ] Cortar piezas de la máquina.
