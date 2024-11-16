@@ -8,7 +8,7 @@
 ## Boceto de los componentes
 
 - [x] Arduino Mega
-- [ ] Keypad
+- [x] Keypad
 - [x] Display LCD
 - [x] Ultrasonido
 - [ ] Alambre
