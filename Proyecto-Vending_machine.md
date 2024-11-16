@@ -81,3 +81,6 @@ Para conectarlo a la protoboard hemos diseñado nuestro circuto teniendo en cuen
 
 ![image](https://github.com/user-attachments/assets/d7dfc8f2-9e45-4bc2-8733-c16c838c5ac8)
 
+Para poder utilizar el keypad hemos tenido que instalar la librería keypad.
+
+![image](https://github.com/user-attachments/assets/a29378d3-0bdc-420a-99d2-5a1041ff1942)
