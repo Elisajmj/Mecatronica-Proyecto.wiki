@@ -115,7 +115,24 @@ Para regular el brillo de la pantalla hemos utilizado el siguiente potenciometro
 width="200">
 </p>
 
-Probando keypad y display
+Para conectar el display en el arduino he seguido el siguiente esquema de conexiones:
+
+- VSS conectado al pin 5V.
+- VDD conectado a GND.
+- V0 conectado a la patilla central del potenciometro.
+- RS conectado al pin 12.
+- RW conectado al pin 5V.
+- E conectado al pin 11.
+- D4 conectado al pin 5.
+- D5 conectado al pin 4.
+- D6 conectado al pin 3.
+- D7 conectado al pin 2.
+- A conectado al pin GND atraves de una resistencia de 220 ohmios.
+- K conectado al pin 5V.
+
+
+
+**Probando keypad y display**
 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/83a4da25-deb4-4e80-80db-768279eaa96e"
@@ -123,6 +140,8 @@ width="500">
 </p>
 
 <br>
+
+
 
 
 ## Tareas
