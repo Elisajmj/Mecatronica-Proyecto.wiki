@@ -110,6 +110,8 @@ Para la conexión del LCD y la puesta en marcha nos hemos ayudado de la siguient
 
 Para regular el brillo de la pantalla hemos utilizado el siguiente potenciometro.
 
+La patilla que tiene el tornillo la he conectado al pin 5V y el otro extremo al pin GND.
+
 <p align="center">
 <img src="https://github.com/user-attachments/assets/e2a10ef0-8ab9-4fca-8533-cb5d52109196"
 width="200">
