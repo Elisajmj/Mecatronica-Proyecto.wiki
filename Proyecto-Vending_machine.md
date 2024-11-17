@@ -102,9 +102,25 @@ Nos hemos ayudado de este código para poner en marcha el keypad: [código keypa
 ![keypad-f](https://github.com/user-attachments/assets/14713de5-a7f2-4ef1-ad2e-9ad59c45a8dd)
 
 
+### Display
+
+Para la conexión del LCD y la puesta en marcha nos hemos ayudado de la siguiente página: [Conexión LCD](https://docs.arduino.cc/learn/electronics/lcd-displays/)
 
 
 
+Para regular el brillo de la pantalla hemos utilizado el siguiente potenciometro.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/e2a10ef0-8ab9-4fca-8533-cb5d52109196"
+width="200">
+</p>
+
+Probando keypad y display
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/83a4da25-deb4-4e80-80db-768279eaa96e"
+width="500">
+</p>
 
 <br>
 
