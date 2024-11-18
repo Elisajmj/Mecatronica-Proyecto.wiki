@@ -143,12 +143,36 @@ width="500">
 <br>
 
 
+### Servomotores
 
+Para este apartado usaremos la librería "Servo.h" que regula el PWM de los servos y así el código queda más limpio como podemos ver.
+```cpp
+// Configurar el servo para máxima velocidad en sentido antihorario
+servos[i].writeMicroseconds(2000); // 2000 µs: Máxima velocidad en sentido antihorario
+
+delay(2000); // Esperar 2 segundos para observar la rotación
+
+// Detener el servo
+servos[i].writeMicroseconds(1500); // 1500 µs: Detener el movimiento del servo
+```
+
+La conexíon de los pines como podemos observar en el esquema es sencillamente conectar cada servo a GND y 5V y al pin que controle el sevo motor en cuestión, en este caso: 
+- Servo 1 conectado al pin 2
+- Servo 2 conectado al pin 3
+- Servo 3 conectado al pin 4
+- Servo 4 conectado al pin 5
+
+Lo **más complicado** ha sido la eleccion del **material para hacer los "muelles"** donde se encuentra la comida de la máquina. 
+Ya que si el material es demasiado fino es fácil unirlo al servo pero es demasiado flexible y no empuja la comida, mientras que si el material es demasiado grueso la conexión con el sevo se hace imposible.
+
+Por ello hemos tenido dificultades y hemos probado:
+- Un alambre regular de 0,9mm, resultó facil unirlo al servo pero se dobla con facilidad y no es capaz de mover la comida
 
 ## Tareas
 - [x] Recoger en el laboratorio los componentes que vamos a utilizar.
 - [x] Comprar componentes que no tienen en el laboratorio.
 - [ ] Código Keypad y display LCD.
 - [x] Código ultrasonidos.
-- [ ] Código servomotores.
+- [x] Código servomotores.
 - [ ] Cortar piezas de la máquina.
+- [ ] Juntar el funcionamiento de cada componente
