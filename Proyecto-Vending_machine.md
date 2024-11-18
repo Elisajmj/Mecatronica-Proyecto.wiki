@@ -2,8 +2,8 @@
 - [ ] Hacer una máquina expendedora con producotos distribuidos en un 3x3
 - [x] Hacer un "lector de tarjetas" con un ultrasonidos
 - [x] El ultrasonidos detecta si tiene un cliente cerca
-- [ ] Seleccionar el producto con un keypad
-- [ ] Que tenga feedback con una pantalla LCD, leds y un buzzer (plus)
+- [x] Seleccionar el producto con un keypad
+- [x] Que tenga feedback con una pantalla LCD, leds y un buzzer (plus)
 
 ## Boceto de los componentes
 
@@ -19,7 +19,6 @@
 - [x] Cables
 - [ ] Cartón/Contrachapado/Fe
 - [ ] Lámina de plástico transparente
-- [ ] Superglue
 - [x] LEDs
 
 ## Planos 2D de la máquina
