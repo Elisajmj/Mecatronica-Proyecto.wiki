@@ -195,4 +195,5 @@ Para calcular la distancia entre el sensor y un objeto, aplicamos la siguiente f
 - [x] Código ultrasonidos.
 - [x] Código servomotores.
 - [ ] Cortar piezas de la máquina.
-- [ ] Juntar el funcionamiento de cada componente
+- [ ] Juntar el funcionamiento de cada componente.
+- [ ] Montar las piezas
