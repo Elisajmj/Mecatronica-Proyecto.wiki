@@ -17,7 +17,7 @@
 - [x] Resistencias 
 - [x] Potenciometro (Brillo LCD)
 - [x] Cables
-- [ ] Cartón/Contrachapado/Fe
+- [ ] Cartón/Chapa
 - [ ] Lámina de plástico transparente
 - [x] LEDs
 
