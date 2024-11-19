@@ -168,6 +168,26 @@ Ya que si el material es demasiado fino es fácil unirlo al servo pero es demasi
 Por ello hemos tenido dificultades y hemos probado:
 - Un alambre regular de 0,9mm, resultó facil unirlo al servo pero se dobla con facilidad y no es capaz de mover la comida
 
+### Sensor ultrasonidos HC-SR04
+
+Hemos utilizado un sensor ultrasonidos para detectar si hay un cliente y para el método de pago con tarjeta.
+
+Destacamos los pines del ultrasonidos:
+```c
+const int TRIGGERPIN = 9;
+const int ECHOPIN = 10;
+```
+
+El pin **Trigger** se define como output y el pin **Echo** como input.
+```c
+pinMode(TRIGGERPIN, OUTPUT);
+pinMode(ECHOPIN, INPUT);
+```
+
+El pin Trigger envía un pulso y espera un tiempo para recibir el pulso de respuesta del pin Echo.
+
+Para calcular la distancia entre el sensor y un objeto, aplicamos la siguiente fórmula: **distance = time / 29 / 2.0**; donde *time* es el pulso de respuesta del pin Echo.
+
 ## Tareas
 - [x] Recoger en el laboratorio los componentes que vamos a utilizar.
 - [x] Comprar componentes que no tienen en el laboratorio.
