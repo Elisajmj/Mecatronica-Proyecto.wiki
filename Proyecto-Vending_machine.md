@@ -11,7 +11,7 @@
 - [x] Keypad
 - [x] Display LCD
 - [x] Ultrasonido
-- [ ] Alambre
+- [x] Alambre
 - [x] Servo/Motor (360º)
 - [x] Protoboard
 - [x] Resistencias 
