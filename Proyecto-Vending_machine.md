@@ -191,7 +191,7 @@ Para calcular la distancia entre el sensor y un objeto, aplicamos la siguiente f
 ## Tareas
 - [x] Recoger en el laboratorio los componentes que vamos a utilizar.
 - [x] Comprar componentes que no tienen en el laboratorio.
-- [ ] Código Keypad y display LCD.
+- [x] Código Keypad y display LCD.
 - [x] Código ultrasonidos.
 - [x] Código servomotores.
 - [ ] Cortar piezas de la máquina.
