@@ -1,5 +1,5 @@
 ## Conceptos generales máquina expendedora
-- [ ] Hacer una máquina expendedora con producotos distribuidos en un 3x3
+- [ ] Hacer una máquina expendedora con producotos distribuidos en un 2x2
 - [x] Hacer un "lector de tarjetas" con un ultrasonidos
 - [x] El ultrasonidos detecta si tiene un cliente cerca
 - [x] Seleccionar el producto con un keypad
@@ -167,6 +167,13 @@ Ya que si el material es demasiado fino es fácil unirlo al servo pero es demasi
 
 Por ello hemos tenido dificultades y hemos probado:
 - Un alambre regular de 0,9mm, resultó facil unirlo al servo pero se dobla con facilidad y no es capaz de mover la comida
+- Alambre de 1,5mm, en este caso si ha resultado efectivo y además hemos unido estos alambres a los servos anclando un trozo de cartón
+al "muelle" y este trozo de carton al cabezal del servo con el alambre original
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/75eec57c-06fc-45f1-b9cc-ce970b825979" alt="Imagen 1" width="15%" />
+  <img src="https://github.com/user-attachments/assets/84621d50-ebce-479d-963e-2ba2038e33e0" alt="Imagen 2" width="15%" />
+</p>
 
 ### Sensor ultrasonidos HC-SR04
 
@@ -194,6 +201,7 @@ Para calcular la distancia entre el sensor y un objeto, aplicamos la siguiente f
 - [x] Código Keypad y display LCD.
 - [x] Código ultrasonidos.
 - [x] Código servomotores.
-- [ ] Cortar piezas de la máquina.
+- [X] Cortar piezas de la máquina.
 - [ ] Juntar el funcionamiento de cada componente.
 - [ ] Montar las piezas
+- [ ] Comprobar el funcionamiento general de la máquina
