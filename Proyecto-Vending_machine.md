@@ -17,8 +17,8 @@
 - [x] Resistencias 
 - [x] Potenciometro (Brillo LCD)
 - [x] Cables
-- [ ] Cartón/Chapa
-- [ ] Lámina de plástico transparente
+- [x] Cartón/Chapa
+- [x] Lámina de plástico transparente
 - [x] LEDs
 
 ## Planos 2D de la máquina
