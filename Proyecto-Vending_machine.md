@@ -210,13 +210,18 @@ width="400">
 
 
 ## Presupuesto
-- 2 Velcro con adhesivo 1.90€ 
-- Supertite adhesivo 1.15€ 
-- Lima para metal triangular 1.95€ 
-- Forro 45x5M Renolit 2.25€ 
-- Haribo 1.20€ 
-- Cartón pluma negro 4.25€ 
-- Bits 0.50€
+
+| Material | Precio | Unidades | Total |
+|-------|------|------|------|
+|  Velcro con adhesivo |   0.95€   |   2  |   1.90€   |
+|  Supertite adhesivo   |   1.15€  |   1  |  1.15€   |
+|  Lima para metal triangular   |   1.95€  |   1  |  1.95€  |
+|  Forro 45x5M Renolit   |   2.25€  |   1  |  2.25€  |
+|  Haribo    |   1.20€  |   1  |  1.20€  |
+|  Cartón pluma negro   |   4.25€  |   1  |  4.25€  |
+| Bits   |   0.50€  |   1  |  0.50€  |
+|    |     |   **Total**  |    |
+
 
 
 ## Tareas
