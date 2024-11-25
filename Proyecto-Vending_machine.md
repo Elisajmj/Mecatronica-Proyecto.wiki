@@ -195,6 +195,20 @@ El pin Trigger envía un pulso y espera un tiempo para recibir el pulso de respu
 
 Para calcular la distancia entre el sensor y un objeto, aplicamos la siguiente fórmula: **distance = time / 29 / 2.0**; donde *time* es el pulso de respuesta del pin Echo. Dividimos *time* entre 29 porque 29 microsec = 1 cm. Por último, dividimos entre dos porque *pulseIn* mide el tiempo de ida y vuelta, y solo nos interesa la distancia de ida para calcular la distancia.
 
+## Proceso de montaje
+
+
+
+
+## Presupuesto
+- 2 Velcro con adhesivo 1.90€ 
+- Supertite adhesivo 1.15€ 
+- Lima para metal triangular 1.95€ 
+- Forro 45x5M Renolit 2.25€ 
+- Haribo 1.20€ 
+- Cartón pluma negro 4.25€ 
+
+
 ## Tareas
 - [x] Recoger en el laboratorio los componentes que vamos a utilizar.
 - [x] Comprar componentes que no tienen en el laboratorio.
