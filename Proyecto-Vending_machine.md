@@ -197,7 +197,16 @@ Para calcular la distancia entre el sensor y un objeto, aplicamos la siguiente f
 
 ## Proceso de montaje
 
+Para empezar hemos cortado las piezas de la máquina. 
 
+Lo ha hecho nuestra compañera Sofía en la empresa en la que está de prácticas y gracias a ello hemos conseguido hacerla de chapa.
+
+<br>
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/31a2117e-a527-4d00-9dd0-fc7866f8e2c5"
+width="400">
+</p>
 
 
 ## Presupuesto
@@ -207,6 +216,7 @@ Para calcular la distancia entre el sensor y un objeto, aplicamos la siguiente f
 - Forro 45x5M Renolit 2.25€ 
 - Haribo 1.20€ 
 - Cartón pluma negro 4.25€ 
+- Bits 0.50€
 
 
 ## Tareas
