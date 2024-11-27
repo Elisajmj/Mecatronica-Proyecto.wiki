@@ -1,5 +1,5 @@
 ## Conceptos generales máquina expendedora
-- [ ] Hacer una máquina expendedora con producotos distribuidos en un 2x2
+- [x] Hacer una máquina expendedora con producotos distribuidos en un 2x2
 - [x] Hacer un "lector de tarjetas" con un ultrasonidos
 - [x] El ultrasonidos detecta si tiene un cliente cerca
 - [x] Seleccionar el producto con un keypad
