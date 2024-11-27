@@ -177,6 +177,9 @@ al "muelle" y este trozo de carton al cabezal del servo con el alambre original
 
 ### Sensor ultrasonidos HC-SR04
 
+![imagen](https://github.com/user-attachments/assets/d942f318-33d7-4415-9249-e545739418af)
+
+
 Hemos utilizado un sensor ultrasonidos para detectar si hay un cliente y para el método de pago con tarjeta.
 
 Destacamos los pines del ultrasonidos:
