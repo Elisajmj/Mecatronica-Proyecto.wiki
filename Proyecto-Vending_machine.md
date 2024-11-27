@@ -221,8 +221,8 @@ width="400">
 |  Lima para metal triangular   |   1.95€  |   1  |  1.95€  |
 |  Forro 45x5M Renolit   |   2.25€  |   1  |  2.25€  |
 |  Cartón pluma negro   |   4.25€  |   1  |  4.25€  |
-| Servos   |   €  |   5  |  €  |
-|  Numpad    |   €  |   1  |  €  |
+|  Servos   |   0.59€  |   5  |  2.97€  |
+|  Numpad    |   3.42€  |   1  |  3.42€  |
 |    |     |   **Total**  |    |
 
 
@@ -234,6 +234,6 @@ width="400">
 - [x] Código ultrasonidos.
 - [x] Código servomotores.
 - [X] Cortar piezas de la máquina.
-- [ ] Juntar el funcionamiento de cada componente.
+- [x] Juntar el funcionamiento de cada componente.
 - [ ] Montar las piezas
 - [ ] Comprobar el funcionamiento general de la máquina
