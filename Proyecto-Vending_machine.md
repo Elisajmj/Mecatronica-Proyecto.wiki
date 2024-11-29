@@ -177,7 +177,11 @@ al "muelle" y este trozo de carton al cabezal del servo con el alambre original
 
 ### Sensor ultrasonidos HC-SR04
 
-![imagen](https://github.com/user-attachments/assets/d942f318-33d7-4415-9249-e545739418af)
+<br>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/d942f318-33d7-4415-9249-e545739418af"/>
+</p>
 
 
 Hemos utilizado un sensor ultrasonidos para detectar si hay un cliente y para el método de pago con tarjeta.
@@ -223,7 +227,7 @@ width="400">
 |  Cartón pluma negro   |   4.25€  |   1  |  4.25€  |
 |  Servos   |   0.59€  |   5  |  2.97€  |
 |  Numpad    |   3.42€  |   1  |  3.42€  |
-|    |     |   **Total**  |    |
+|    |     |   **Total**  |  **17.89€**  |
 
 
 
