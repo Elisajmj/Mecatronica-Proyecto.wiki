@@ -118,18 +118,18 @@ width="200">
 
 Para conectar el display en el arduino he seguido el siguiente esquema de conexiones:
 
-- VSS conectado al pin 5V.
-- VDD conectado a GND.
+- VSS conectado a GND.
+- VDD conectado a 5V.
 - V0 conectado a la patilla central del potenciometro.
 - RS conectado al pin 12.
-- RW conectado al pin 5V.
+- RW conectado a 5V.
 - E conectado al pin 11.
 - D4 conectado al pin 5.
 - D5 conectado al pin 4.
 - D6 conectado al pin 3.
 - D7 conectado al pin 2.
-- A conectado al pin GND atraves de una resistencia de 220 ohmios.
-- K conectado al pin 5V.
+- A conectado a 5V atraves de una resistencia de 220 ohmios.
+- K conectado a GND.
 
 
 
