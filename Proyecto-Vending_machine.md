@@ -124,10 +124,10 @@ Para conectar el display en el arduino he seguido el siguiente esquema de conexi
 - RS conectado al pin 12.
 - RW conectado a GND.
 - E conectado al pin 11.
-- D4 conectado al pin 5.
-- D5 conectado al pin 4.
-- D6 conectado al pin 3.
-- D7 conectado al pin 2.
+- D4 conectado al pin 50.
+- D5 conectado al pin 48.
+- D6 conectado al pin 46.
+- D7 conectado al pin 44.
 - A conectado a 5V atraves de una resistencia de 220 ohmios.
 - K conectado a GND.
 
