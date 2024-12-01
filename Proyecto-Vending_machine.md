@@ -242,6 +242,30 @@ width="400">
 - Elegir el grosor del alambre también ha sido un problema ya que si es demasiado fino es fácil unirlo al servo pero es demasiado flexible y no empuja la comida, mientras que si el material es demasiado grueso la conexión con el sevo se hace imposible.
 
 
+## Funcionamiento :+1: 
+:one: Iniciamos la máquina expendedora.
+
+:two: El sensor ultrasonido se activa para buscar que haya persona cerca. Sino hay persona a menos de 7 cm seguimos esperando a que alguien llegue.
+
+:three: Una vez que detectamos persona, se inicia el proceso de compra.
+
+:four: Te pide que introduzcas un código del producto.
+  - Si el código es correcto pasamos al siguiente paso.
+  - Si el código es incorrecto, volvemos a pedir código.
+
+:five: Tras elegir el producto mostramos el precio.
+
+:six: Una vez que se muestra el precio tienes que pasar la "tarjeta" por el ultrasonido para hacer la compra.
+
+:seven: Tras realizar la compra, los servomotores se activan para mover el producto y que caiga.
+
+:eight: Una vez ha caido el producto se puede coger y se muestra un mensaje al acabar el proceso.
+
+:nine: Se vuelve a empezar el paso 1.
+
+(Si en algún momento de la compra se deja de detectar a persona, se reinicia el funcionamiento al primer paso.)
+ 
+
 ## Tareas
 - [x] Recoger en el laboratorio los componentes que vamos a utilizar.
 - [x] Comprar componentes que no tienen en el laboratorio.
