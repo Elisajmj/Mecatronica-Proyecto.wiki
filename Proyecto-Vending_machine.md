@@ -310,3 +310,11 @@ Aquí añadimos que hemos aprendido al realizar este proyecto.
 - [x] Juntar el funcionamiento de cada componente.
 - [ ] Montar las piezas
 - [x] Comprobar el funcionamiento general de la máquina
+
+
+## Autores
+- Elisa Jazmín Matos Juárez: [https://github.com/Elisajmj](Elisa)
+
+- Sofía Perales: [https://github.com/sperales2020](Sofía )
+
+- Santiago Prieto Núñez: [https://github.com/sprieton](Santiago )
