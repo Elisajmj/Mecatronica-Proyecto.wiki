@@ -241,6 +241,8 @@ width="400">
 
 - Elegir el grosor del alambre también ha sido un problema ya que si es demasiado fino es fácil unirlo al servo pero es demasiado flexible y no empuja la comida, mientras que si el material es demasiado grueso la conexión con el sevo se hace imposible.
 
+- Hicimos nuestro esquema de conexiones en fritzing pero tuvimos que modificarlo puesto que no estaban bien hechas las conexiones.
+
 <br>
 
 ## Funcionamiento :+1: 
