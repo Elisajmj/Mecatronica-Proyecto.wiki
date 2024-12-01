@@ -5,7 +5,7 @@
 - [x] Seleccionar el producto con un keypad
 - [x] Que tenga feedback con una pantalla LCD, leds y un buzzer (plus)
 
-## Boceto de los componentes
+## Boceto de los componentes :pencil2:
 
 - [x] Arduino Mega
 - [x] Keypad
@@ -21,11 +21,11 @@
 - [x] Lámina de plástico transparente
 - [x] LEDs
 
-## Planos 2D de la máquina
+## Planos 2D de la máquina :triangular_ruler:
 
 ![image](https://github.com/user-attachments/assets/e582053d-e3d8-4741-888e-e79ffa033983)
 
-## Planos 3D y cotas de las piezas
+## Planos 3D y cotas de las piezas  
 
 Ayundandonos de FreeCAD hemos creado el modelo 3D de la máquina expendedora.
 
@@ -37,7 +37,7 @@ Ejemplo de las cotas que hemos hecho (el resto están en el proyecto de FreeCAD)
 ![image](https://github.com/user-attachments/assets/3026d64e-2cee-4b33-bc10-2d2f434dac7e)
 
 
-## Esquema electrónica
+## Esquema electrónica :bulb:
 
 Hemos hecho un fritzing con el esquema de conexiones de la electrónica.
 
@@ -66,7 +66,7 @@ En la siguiente imagen se puede ver mejor el esquema:
 <br>
 
 ## Funcionamiento de los componentes
-### Keypad
+### Keypad :keyboard:
 
 La disposición de los pines para la mayoría de los teclados de membrana se verá así:
 
@@ -143,7 +143,7 @@ width="500">
 <br>
 
 
-### Servomotores
+### Servomotores 
 
 Para este apartado usaremos la librería "Servo.h" que regula el PWM de los servos y así el código queda más limpio como podemos ver.
 ```cpp
@@ -175,7 +175,7 @@ al "muelle" y este trozo de carton al cabezal del servo con el alambre original
   <img src="https://github.com/user-attachments/assets/84621d50-ebce-479d-963e-2ba2038e33e0" alt="Imagen 2" width="15%" />
 </p>
 
-### Sensor ultrasonidos HC-SR04
+### Sensor ultrasonidos HC-SR04 
 
 <br>
 
@@ -202,7 +202,7 @@ El pin Trigger envía un pulso y espera un tiempo para recibir el pulso de respu
 
 Para calcular la distancia entre el sensor y un objeto, aplicamos la siguiente fórmula: **distance = time / 29 / 2.0**; donde *time* es el pulso de respuesta del pin Echo. Dividimos *time* entre 29 porque 29 microsec = 1 cm. Por último, dividimos entre dos porque *pulseIn* mide el tiempo de ida y vuelta, y solo nos interesa la distancia de ida para calcular la distancia.
 
-## Proceso de montaje
+## Proceso de montaje :construction:
 
 Para empezar hemos cortado las piezas de la máquina. 
 
@@ -216,7 +216,8 @@ width="400">
 </p>
 
 
-## Presupuesto
+
+## Presupuesto :dollar: 
 
 | Material | Precio por unidad | Unidades | Precio total |
 |-------|------|------|------|
@@ -230,6 +231,16 @@ width="400">
 |    |     |   **Total**  |  **17.89€**  |
 
 
+<br>
+
+## Problemas que  nos han surgido :warning:
+
+- Al tener tantos cables en la protoboard (ya que no podemos conectar todos los cables direnctamente en el arduino), ha sido un poco lioso comprobar qué componente nos estaba dando problemas.
+
+- Hemos tenido problemas con añadir el LCD a todo el proyecto puesto que estabamos conectado algunos pines de forma incorrecta.
+
+- Elegir el grosor del alambre también ha sido un problema ya que si es demasiado fino es fácil unirlo al servo pero es demasiado flexible y no empuja la comida, mientras que si el material es demasiado grueso la conexión con el sevo se hace imposible.
+
 
 ## Tareas
 - [x] Recoger en el laboratorio los componentes que vamos a utilizar.
@@ -240,4 +251,4 @@ width="400">
 - [X] Cortar piezas de la máquina.
 - [x] Juntar el funcionamiento de cada componente.
 - [ ] Montar las piezas
-- [ ] Comprobar el funcionamiento general de la máquina
+- [x] Comprobar el funcionamiento general de la máquina
