@@ -241,6 +241,7 @@ width="400">
 
 - Elegir el grosor del alambre también ha sido un problema ya que si es demasiado fino es fácil unirlo al servo pero es demasiado flexible y no empuja la comida, mientras que si el material es demasiado grueso la conexión con el sevo se hace imposible.
 
+<br>
 
 ## Funcionamiento :+1: 
 :one: Iniciamos la máquina expendedora.
@@ -270,6 +271,11 @@ width="400">
 
 ## Demostración de funcionamiento :video_camera: 
 
+<br>
+
+## Conclusiones
+
+Aquí añadimos que hemos aprendido al realizar este proyecto.
 
 ## Tareas
 - [x] Recoger en el laboratorio los componentes que vamos a utilizar.
