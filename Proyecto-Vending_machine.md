@@ -266,6 +266,11 @@ width="400">
 (Si en algún momento de la compra se deja de detectar a persona, se reinicia el funcionamiento al primer paso.)
  
 
+<br>
+
+## Demostración de funcionamiento :video_camera: 
+
+
 ## Tareas
 - [x] Recoger en el laboratorio los componentes que vamos a utilizar.
 - [x] Comprar componentes que no tienen en el laboratorio.
