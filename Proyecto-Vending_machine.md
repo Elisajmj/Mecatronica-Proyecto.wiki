@@ -245,6 +245,27 @@ width="400">
 
 <br>
 
+## Divide y venceras :trophy: 
+
+Para llevar a cabo este proyecto, dividimos el trabajo en tres áreas principales para maximizar la eficiencia. 
+
+Cada miembro se especializó en una tarea, pero trabajamos juntos en la etapa de ensamblaje y pruebas finales.
+
+Distribución de Tareas:
+- Keypad y LCD:
+   - Programación de la interfaz para ingresar códigos y mostrar información en la pantalla.
+   - Implementación de validaciones de códigos y retroalimentación en caso de error.
+
+- Servomotores:
+   - Configuración de los motores para mover los productos.
+   - Diseño y prueba de los "muelles" para asegurar que los productos caigan correctamente.
+
+- Ultrasonidos:
+   - Integración del sensor para detectar la presencia de clientes y simular el lector de tarjetas.
+   - Ajuste de la sensibilidad y calibración de distancias.
+
+<br>
+
 ## Funcionamiento :+1: 
 :one: Iniciamos la máquina expendedora.
 
