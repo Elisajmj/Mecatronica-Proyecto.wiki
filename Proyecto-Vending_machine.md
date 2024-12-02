@@ -215,7 +215,53 @@ Lo ha hecho nuestra compañera Sofía en la empresa en la que está de práctica
 width="400">
 </p>
 
+Una vez que tenemos el código completo y funcional pasamos a colocar los sensores dentro de la máquina.
 
+Para ello hemos cortados varias piezas de cartón para poder apoyar la protoboard y el arduino mega como se puede observar en la foto.
+
+<br>
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/0044af3e-e174-4682-b375-b0838b5698a8"
+width="300">
+</p>
+
+<br>
+
+Tras la colocación de los soportes de cartón hemos colocado el lcd, el ultrasonido y el keypad.
+
+<br>
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/45e955f1-bee1-4818-bc06-64a52281280c"
+width="300">
+</p>
+
+<br>
+
+Una vez que hemos añadido y comprobado que funciona el montaje de los sensores pasamos a incorporar los servomotores.
+
+Hemos cortado un trozo de cartón negro como "doble fondo" para que no se vean los cables de los servos.
+
+<br>
+
+***(Probando dónde colocar los servos)***
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/bbbf6145-97a4-4aaa-bbd3-51761fee40a1"
+width="300">
+</p>
+
+<br>
+
+***(Cortando piezas de cartón)***
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/0c621f69-088e-4b95-a3ce-c3f5395425b7"
+width="400">
+</p>
+
+<br>
 
 ## Presupuesto :dollar: 
 
@@ -242,6 +288,11 @@ width="400">
 - Elegir el grosor del alambre también ha sido un problema ya que si es demasiado fino es fácil unirlo al servo pero es demasiado flexible y no empuja la comida, mientras que si el material es demasiado grueso la conexión con el sevo se hace imposible.
 
 - Hicimos nuestro esquema de conexiones en fritzing pero tuvimos que modificarlo puesto que no estaban bien hechas las conexiones.
+
+- Al cortar las piezas de la máquina, no hubo mucha precisión y nos quedaron algunos huecos.
+
+- Para poder pulsar las teclas del keypad bien, necesitamos cortar unas piezas de cartón para que estuviera lo suficientemente rígido para pulsar las teclas.
+
 
 <br>
 
