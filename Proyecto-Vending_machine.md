@@ -66,7 +66,7 @@ En la siguiente imagen se puede ver mejor el esquema:
 <br>
 
 ## Funcionamiento de los componentes
-### Keypad :keyboard:
+### Keypad
 
 La disposición de los pines para la mayoría de los teclados de membrana se verá así:
 
