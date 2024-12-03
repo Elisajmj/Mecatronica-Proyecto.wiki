@@ -21,6 +21,8 @@
 - [x] Lámina de plástico transparente
 - [ ] LEDs
 
+En este link podemos encontrar información más detallada de los componentes utilizados: [componentes](https://github.com/Elisajmj/Mecatronica-Proyecto/wiki/Hardware)
+
 ## Planos 2D de la máquina :triangular_ruler:
 
 ![image](https://github.com/user-attachments/assets/e582053d-e3d8-4741-888e-e79ffa033983)
