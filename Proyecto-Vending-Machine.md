@@ -357,7 +357,7 @@ width="350">
 |  Supertite adhesivo   |   1.15€  |   1  |  1.15€   |
 |  Lima para metal triangular   |   1.95€  |   1  |  1.95€  |
 |  Forro 45x5M Renolit   |   2.25€  |   1  |  2.25€  |
-|  Cartón pluma negro   |   4.25€  |   1  |  4.25€  |
+|  Cartón pluma negro   |   4.25€  |   2  |  8.50€  |
 |  Servos   |   0.59€  |   5  |  2.97€  |
 |  Numpad    |   3.42€  |   1  |  3.42€  |
 |    |     |   **Total**  |  **17.89€**  |
