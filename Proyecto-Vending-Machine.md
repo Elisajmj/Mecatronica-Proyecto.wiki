@@ -216,6 +216,11 @@ El funcionamiento software de la máquia expendedora es en concepto sencillo, he
 ![Captura de pantalla 2024-12-03 205231](https://github.com/user-attachments/assets/9a7bacf7-f971-43ac-9aef-23997c58c8e9)
 
 
+Antes de pasar al montaje quiero hacer una mención a **cómo se comprueba si hay un cliente cerca** y si este ha estado durante suficiente tiempo sin ser detectado como para reiniciar al primer estado
+
+```cpp
+
+```
 
 ## Proceso de montaje :construction:
 
