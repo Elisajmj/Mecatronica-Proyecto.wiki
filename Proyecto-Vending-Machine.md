@@ -206,11 +206,13 @@ Para calcular la distancia entre el sensor y un objeto, aplicamos la siguiente f
 
 ## Código completo
 El funcionamiento software de la máquia expendedora es en concepto sencillo, hemos planteado hacer una máquina de estados como se vé mas abajo con 5 estados:
-1- **Waiting for client:**  En este estado la máquina simplemente lee el ultrasonidos hasta que tiene un cliente cerca
-2- **Taking order:** Durante esta fase recibimos datos del pedido con el keypad si el cliente se marcha volvemos a waiting for client (flecha roja) si no pasamos el código completo si es correcto a la siguiente fase
-3- **Charging:** En esta fase el cliente debe "pagar" el producto acercando una tarjeta al ultrasonidos, una vez más hay una flecha roja si se marcha volvemos a waiting for client
-4- **Processing order:** Aquí sencillamente hacemos rotar el servo correspondiente al producto
-5- **Idle:** Finalmente esperamos un momento a que el cliente recoja su producto y volvemos a la fase de waiting client al acabar
+1. **Waiting for client:**  En este estado la máquina simplemente lee el ultrasonidos hasta que tiene un cliente cerca
+2. **Taking order:** Durante esta fase recibimos datos del pedido con el keypad si el cliente se marcha, volvemos a waiting for client flecha roja si no pasamos el código completo si es correcto a la siguiente fase
+3. **Charging:** En esta fase el cliente debe "pagar" el producto acercando una tarjeta al ultrasonidos, una vez más hay una flecha roja si se marcha volvemos a waiting for client
+4. **Processing order:** Aquí sencillamente hacemos rotar el servo correspondiente al producto
+5. **Idle:** Finalmente esperamos un momento a que el cliente recoja su producto y volvemos a la fase de waiting client al acabar
+
+
 ![Captura de pantalla 2024-12-03 205231](https://github.com/user-attachments/assets/9a7bacf7-f971-43ac-9aef-23997c58c8e9)
 
 
