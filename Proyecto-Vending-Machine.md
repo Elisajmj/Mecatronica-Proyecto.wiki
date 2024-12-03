@@ -320,6 +320,22 @@ width="400">
 
 <br>
 
+***(Añadiendo los servos)***
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/28d9f2c6-1676-48c4-8b83-af180d31defc"
+width="400">
+</p>
+
+<br>
+
+***(Haciendo el fritzing)***
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/8f776b6b-5d83-447b-8bdc-63729f85fcff"
+width="400">
+</p>
+
 ## Presupuesto :dollar: 
 
 | Material | Precio por unidad | Unidades | Precio total |
