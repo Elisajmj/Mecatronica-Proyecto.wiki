@@ -449,7 +449,16 @@ Distribución de Tareas:
 
 ## Conclusiones
 
-Aquí añadimos que hemos aprendido al realizar este proyecto.
+- Hemos aprendido a conectar y configurar diversos componentes como el keypad, la pantalla LCD, los servomotores y el sensor ultrasónico, comprendiendo cómo trabajan juntos para lograr el objetivo del proyecto.
+
+- El uso de herramientas como Fritzing y KiCad nos ayudó a organizar y visualizar las conexiones electrónicas de manera más clara y profesional.
+
+- La colaboración durante las fases de integración y pruebas finales fue clave para el éxito del proyecto.
+
+
+Hemos "sufrido un poco" con la inestabilidad de las conexiones pero hemos disfrutado del proceso y de ver nuestra idea hecha realidad y bien funcional.
+
+<br>
 
 ## Tareas
 - [x] Recoger en el laboratorio los componentes que vamos a utilizar.
