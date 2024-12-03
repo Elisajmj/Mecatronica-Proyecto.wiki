@@ -50,6 +50,10 @@ En la siguiente imagen se puede comprobar la conexión del keypad con el arduino
 ![Keypad](https://github.com/Elisajmj/Mecatronica-Proyecto/blob/main/resources/figures/keypad-connection.png)
 
 
+A la hora del montaje tuvimos que cambiar los pines para que la distribución de los pines coincideiese con la posición de los sensores y de la placa. El esquema final es el siguiente:
+
+![Captura desde 2024-12-03 21-48-58](https://github.com/user-attachments/assets/17510fdc-4648-4220-9f99-60392db73db1)
+
 
 
 ### Circuito eléctrico
