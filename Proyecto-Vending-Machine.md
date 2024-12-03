@@ -459,9 +459,9 @@ Aquí añadimos que hemos aprendido al realizar este proyecto.
 - [x] Código servomotores.
 - [X] Cortar piezas de la máquina.
 - [x] Juntar el funcionamiento de cada componente.
-- [ ] Montar las piezas
+- [x] Montar las piezas
 - [x] Comprobar el funcionamiento general de la máquina
-
+- [ ] Presentar :smile:
 
 ## Autores
 - Elisa Jazmín Matos Juárez: [https://github.com/Elisajmj](Elisa)
