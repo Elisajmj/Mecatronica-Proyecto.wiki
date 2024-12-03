@@ -219,7 +219,33 @@ El funcionamiento software de la máquia expendedora es en concepto sencillo, he
 Antes de pasar al montaje quiero hacer una mención a **cómo se comprueba si hay un cliente cerca** y si este ha estado durante suficiente tiempo sin ser detectado como para reiniciar al primer estado
 
 ```cpp
+// This function returns a bool if the client is near true
+// if the client goes away and is away for more than AWAY_CLIENT_TIME then return false
+bool near_client(){
+  int distance = get_distance();
 
+  // if client isn't near and we detect it, if near return true, else false
+  if(!client_near){
+    client_near = distance <= NEAR_CLIENT_DIST;
+  } else if (distance > NEAR_CLIENT_DIST){  // if we lost the client
+    if(client_lost == 0){   // we just lost the client
+      client_lost = millis(); // get the time of the lost
+      client_near = true;
+    } else {    // this isn't the first lost client loop
+      if((millis() - client_lost) >= AWAY_CLIENT_TIME){ // if AWAY_CLIENT_TIME has passed since lost client
+        client_lost = 0;  // restart the counter
+        client_near = false;
+      } else {    // no so long since we lost the client
+        client_near = true;
+      }
+    }
+  } else {  // if we detect near client again we restart 
+    client_lost = 0;  // restart the counter
+    client_near = true;
+  }
+
+  return client_near;
+}
 ```
 
 ## Proceso de montaje :construction:
