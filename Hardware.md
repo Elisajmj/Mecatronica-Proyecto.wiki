@@ -1,4 +1,4 @@
-**Arduino Mega**
+## **Arduino Mega**
 
 Arduino Mega es una tarjeta de desarrollo open-source construida con un microcontrolador modelo Atmega2560 que posee pines de entradas y salidas (E/S), analógicas y digitales. 
 
@@ -9,7 +9,7 @@ Las posibilidades de realizar desarrollos basados en Arduino tienen como límite
 ![Screenshot from 2024-12-01 18-31-50](https://github.com/user-attachments/assets/f73515cf-cfea-4c46-86d7-c4c01ba97d22)
 
 
-**Keypad**
+## **Keypad**
 
 El teclado matricial es un dispositivo bastante común en proyectos con sistemas microcontrolados como el Arduino y está conformado básicamente por un arreglo de pulsadores distribuidos en forma de matriz, que puede ser leído utilizando pocos pines del Arduino, utilizando el concepto de la multiplexación
 
@@ -17,7 +17,7 @@ El teclado matricial es un dispositivo bastante común en proyectos con sistemas
 width="300">
 
 
-**Display LCD**
+## **Display LCD**
 
 Una pantalla LCD 16*2 es en realidad un módulo LCD básico y fácil de usar. Incluye cristal LCD, placa de control LCD COB (Chip on PCB Board), retroiluminación, cebra para conectar el cristal LCD y la placa de control y un bisel para mantener todo junto. La pantalla LCD de 16 × 2 puede mostrar 16 caracteres por línea y hay dos líneas. Cada carácter tiene píxeles de matriz de puntos de 5 × 7 y el cursor debajo. Todas las pantallas LCD de 16 × 2 usaban originalmente el controlador estándar Hitachi HD44780. Por supuesto, el legendario controlador HD44780 tuvo EOL hace mucho tiempo. Todas las pantallas LCD de 16×2 utilizan controladores LCD compatibles con HD44780. Algunos de ellos son reemplazo de caída, algunos de ellos necesitan modificar un poco el código de inicialización.
 
@@ -45,7 +45,7 @@ Una pantalla LCD 16*2 es en realidad un módulo LCD básico y fácil de usar. In
 width="300">
 
 
-**Ultrasonido**
+## **Ultrasonido**
 
 Su funcionamiento consiste en emitir un sonido ultrasónico por uno de sus transductores, y esperar que el sonido rebote de algún objeto presente, el eco es captador por el segundo transductor. La distancia es proporcional al tiempo que demora en llegar el eco.
 
@@ -53,12 +53,12 @@ Su funcionamiento consiste en emitir un sonido ultrasónico por uno de sus trans
 width="300">
 
 
-**Alambre**
+## **Alambre**
 
 <img src="https://github.com/user-attachments/assets/bdd8d4c2-28bf-4673-88a3-2efb19cab21f"
 width="300">
 
-**Servo/Motor (360º)**
+## **Servo/Motor (360º)**
 
 Un servomotor es un dispositivo alimentado por corriente continua que puede controlar de modo muy exacto la posición (de 0º a 180º) o la velocidad (en revoluciones por minuto, rpm, en sentido horario o antihorario). Tienen 3 pines para su conexión: alimentación (5 V, normalmente), tierra (GND) y el pin de la señal.
 
@@ -67,7 +67,7 @@ Un servomotor es un dispositivo alimentado por corriente continua que puede cont
 width="300">
 
 
-**Protoboard** 
+## **Protoboard** 
 
 La Protoboard, llamada en inglés breadboard, es una placa de pruebas en los que se pueden insertar elementos electrónicos y cables con los que se arman circuitos sin la necesidad de soldar ninguno de los componentes. Las Protoboards tienen orificios conectados entre si por medio de pequeñas laminas metálicas.
 
@@ -75,7 +75,7 @@ La Protoboard, llamada en inglés breadboard, es una placa de pruebas en los que
 width="300">
 
 
-**Resistencias 220 ohmios**
+## **Resistencias 220 ohmios**
 
 componente electrónico diseñado para introducir una resistencia eléctrica determinada entre dos puntos de un circuito eléctrico. El código de colores se utiliza en electrónica para indicar los valores de los componentes electrónicos.
 
@@ -83,7 +83,7 @@ componente electrónico diseñado para introducir una resistencia eléctrica det
 width="300">
 
 
-**Potenciometro (Brillo LCD)**
+## **Potenciometro (Brillo LCD)**
 
 Un potenciómetro es un resistor eléctrico con una variable de resistencia y que generalmente es ajustable manualmente.
 
@@ -93,24 +93,24 @@ Los potenciómetros utilizan tres terminales y se suelen utilizar en circuitos d
 <img src="https://github.com/user-attachments/assets/1af6b357-31d4-47af-a6f9-781d61ce071a"
 width="300">
 
-**Cables**
+## **Cables**
 
 
 <img src="https://github.com/user-attachments/assets/d6cabc41-0715-4fcb-b575-0d6af6edac47"
 width="300">
 
-**Cartón/Chapa**
+## **Cartón/Chapa**
 
 <img src="https://github.com/user-attachments/assets/b5f3c2e7-6a55-45c6-9623-b0c034607a85"
 width="300">
 
-**Lámina de plástico transparente**
+## **Lámina de plástico transparente**
 
 <img src="https://github.com/user-attachments/assets/02e56783-5e34-4087-bc4d-07beeff085d0"
 width="300">
 
 
-**Pila**
+## **Pila**
 
 <br>
 
