@@ -403,7 +403,7 @@ Distribución de Tareas:
 
 :five: Tras elegir el producto mostramos el precio.
 
-:six: Una vez que se muestra el precio tienes que pasar la "tarjeta" por el ultrasonido para hacer la compra.
+:six: Una vez que se muestra el precio tienes que pasar la "tarjeta" por el ultrasonido para hacer la compra (hay que acercar mucho la "tarjeta" para que detecte persona y también que se está pagando).
 
 :seven: Tras realizar la compra, los servomotores se activan para mover el producto y que caiga.
 
