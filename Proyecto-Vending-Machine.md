@@ -336,6 +336,30 @@ width="400">
 width="400">
 </p>
 
+<br>
+
+Una vez que hemos cortado el doble fondo, podemos añadir los muelles.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/8a46e83a-1b98-4bcb-83c5-e62aef3cd746"
+width="350">
+</p>
+
+
+<br>
+
+Para poder pegar la lámina de plástico a la máquina hemos usado velcro. Lo hemos pegado en la máquina y los laterales del plástico.
+
+Así podemos despagarla para rellenar la máquina o arreglar el circuito.
+
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/6f595934-4850-4ec6-a7a3-02a6b528c53d"
+width="350">
+</p>
+
+ 
+
 ## Presupuesto :dollar: 
 
 | Material | Precio por unidad | Unidades | Precio total |
