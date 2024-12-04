@@ -351,7 +351,16 @@ Así podemos despagarla para rellenar la máquina o arreglar el circuito.
 width="350">
 </p>
 
+
+Producto final
  
+<br>
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/18d10fbd-cd54-4517-986e-6c8a529344e2"
+width="350">
+</p>
+
 
 ## Presupuesto :dollar: 
 
