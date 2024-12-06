@@ -472,7 +472,7 @@ Hemos "sufrido un poco" con la inestabilidad de las conexiones pero hemos disfru
 - [x] Juntar el funcionamiento de cada componente.
 - [x] Montar las piezas
 - [x] Comprobar el funcionamiento general de la máquina
-- [ ] Presentar :smile:
+- [x] Presentar :smile:
 
 ## Autores
 - Elisa Jazmín Matos Juárez: [https://github.com/Elisajmj](Elisa)
