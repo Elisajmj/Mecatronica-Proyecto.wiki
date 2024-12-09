@@ -258,7 +258,7 @@ Para empezar hemos cortado las piezas de la máquina.
 
 Lo ha hecho nuestra compañera Sofía en la empresa en la que está de prácticas y gracias a ello hemos conseguido hacerla de chapa.
 
-Para cortar la chapa con las dimensiones exactas, hemos hecho un boceto a papel con las medidas de cada parte y se lo hemos dado a taller para que se guiasen por los planos.
+Para cortar la chapa con las dimensiones exactas, hemos hecho un boceto a papel con las medidas de cada parte y se lo hemos dado a taller para que se guiasen por los planos. Las distancias entre el LCD, el numpad y el ultrasonidos las calculamos en taller una vez estaba la caja hecha.
 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/381a063b-6616-4771-bcca-64f160af9408" width="700" height="600">
