@@ -481,6 +481,13 @@ Hemos "sufrido un poco" con la inestabilidad de las conexiones pero hemos disfru
 - [x] Comprobar el funcionamiento general de la máquina
 - [x] Presentar :smile:
 
+## Fin
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/8d29b483-1644-48f9-bf0c-603f3ed425f7">
+</p>
+
+
 ## Autores
 - Elisa Jazmín Matos Juárez: [https://github.com/Elisajmj](Elisa)
 
